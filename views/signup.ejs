@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Your Account</title>
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- signup.css link -->
+  <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+  <div class="split-container">
+    <!-- Left Side - Brand Section -->
+    <div class="left-side">
+      <div class="circle-1"></div>
+      <div class="circle-2"></div>
+
+      <div class="brand-content">
+        <div class="brand-logo">
+          <i class="fas fa-rocket"></i>
+          <span>Brand</span>
+        </div>
+
+        <h2 class="brand-title">Join Our Community</h2>
+
+        <p class="brand-text">Create an account to access exclusive features and connect with like-minded people.</p>
+
+        <ul class="features-list">
+          <li><i class="fas fa-check"></i> Access exclusive content</li>
+          <li><i class="fas fa-check"></i> Connect with other users</li>
+          <li><i class="fas fa-check"></i> Personalized experience</li>
+          <li><i class="fas fa-check"></i> Save your preferences</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Right Side - Form Section -->
+    <div class="right-side">
+      <div class="form-header">
+        <h2>Create Account</h2>
+        <p>Join our community and get started</p>
+      </div>
+
+      <form action="/signup" method="post" class="signup-form">
+        <div class="input-group">
+          <div class="input-icon">
+            <i class="fas fa-user"></i>
+          </div>
+          <input type="text" name="name" placeholder="Full Name" required>
+        </div>
+
+        <div class="input-group">
+          <div class="input-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <input type="email" name="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="input-group">
+          <div class="input-icon">
+            <i class="fas fa-phone"></i>
+          </div>
+          <input type="tel" name="phone" placeholder="Phone Number" required>
+        </div>
+
+        <div class="input-group">
+          <div class="input-icon">
+            <i class="fas fa-lock"></i>
+          </div>
+          <input type="password" name="passwordHash" placeholder="Password" required>
+          <span class="password-toggle">
+            <i class="fas fa-eye"></i>
+          </span>
+        </div>
+
+        <button type="submit" class="btn btn-signup">
+          <span>Create Account</span>
+          <i class="fas fa-arrow-right"></i>
+        </button>
+
+        <div class="divider">
+          <span>Or continue with</span>
+        </div>
+
+        <button type="button" class="btn btn-social btn-google">
+          <i class="fab fa-google"></i>
+          <a href="/auth/google">Sign up with Google</a>
+        </button>
+      </form>
+
+      <div class="login-link">
+        Already have an account? <a href="/login">Login now</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="signup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Login</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- CSS -->
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+  <div class="login-container">
+
+    <!-- Left Image Section -->
+    <div class="image-section">
+      <div class="image-overlay">
+        <h1>Welcome Back!</h1>
+        <p>Access your dashboard and manage everything in one place.</p>
+        <div class="features">
+          <div class="feature-item">
+            <i class="fas fa-shield-alt"></i>
+            <span>Secure & reliable</span>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-bolt"></i>
+            <span>Fast access</span>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-users"></i>
+            <span>Manage your team</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Form Section -->
+    <div class="form-section">
+      <div class="form-box">
+
+        <h2><i class="fas fa-user-circle"></i> Login to your account</h2>
+        <p class="subtitle">Please enter your credentials to continue</p>
+
+        <form action="/login" method="post">
+          <!-- Username -->
+          <div class="input-group">
+            <i class="fas fa-user"></i>
+            <input type="email" name="email" id="name" required>
+            <label for="email">Email</label>
+          </div>
+
+          <!-- Password -->
+          <div class="input-group">
+            <i class="fas fa-lock"></i>
+            <input type="password" name="passwordHash" id="password" required>
+            <label for="password">Password</label>
+            <span class="toggle-password" id="togglePassword">
+              <i class="fas fa-eye"></i>
+            </span>
+          </div>
+
+          <!-- Remember Me & Forgot Password -->
+          <div class="form-options">
+            <a href="#" class="forgot-link">Forgot Password?</a>
+          </div>
+
+          <!-- Button -->
+          <button type="submit" class="btn">
+            <span>Login</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+
+          <!-- Divider -->
+          <div class="divider"><span>OR</span></div>
+
+          <!-- Social Login -->
+          <div class="social-login">
+            <button type="button" class="social-btn google">
+              <a href="/auth/google">
+                <i class="fab fa-google"></i> Continue with Google
+              </a>
+            </button>
+          </div>
+
+          <!-- Signup -->
+          <p class="signup-text">Don't have an account? <a href="./signup">Sign Up</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="login.js"></script>
+</body>
+
+</html>
